@@ -1,6 +1,6 @@
 # Blue Koi Deals
 
-> Tech comparisons that open with the bottom line, plus a live feed of Amazon deals. Today's best Amazon tech deals, re-checked and timestamped. Power banks and chargers, tablets, laptops, monitors, headphones and earbuds, gaming keyboards and mice, SSDs and PC parts, plus smart TVs, smartwatches, phones, consoles, robot vacuums, cameras and GPUs. Every deal is compared with its 90-day median Amazon price (Keepa price history), never an inflated List Price or MSRP, and each card shows the time its price was checked (Pacific Time).
+> Tech comparisons that open with the bottom line, plus a live feed of Amazon deals. Fresh Amazon tech deals, re-checked and timestamped: laptops, TVs, headphones, phones, smartwatches, robot vacuums, GPUs and more. Prices are re-checked right before posting, never compared with an inflated List Price or MSRP, and each card shows the time its price was checked (Pacific Time).
 
 ## Reviews and comparisons
 - [Home](https://bluekoimedia.com/tech/): Featured tech comparisons, browse-by-category links and a short strip of live deals.
@@ -8,32 +8,32 @@
 - [iPhone 18 Pro Max vs Galaxy S26 Ultra: Which Flagship Should You Buy?](https://bluekoimedia.com/tech/compare/iphone-18-pro-max-vs-galaxy-s26-ultra/): iPhone 18 Pro Max vs Galaxy S26 Ultra: see specs, cameras, battery and software side by side to find the flagship that fits you.
 
 ## Live deals
-- [Today's verified Amazon tech deals](https://bluekoimedia.com/tech/deals/): All live deals, refreshed about every 15 minutes, with the current price, percent off, koi tag (💙 all-time low / 🐟 90-day low / 🌊 lightning deal), and price-check time.
+- [Today's verified Amazon tech deals](https://bluekoimedia.com/tech/deals/): All live deals, refreshed about every 15 minutes, with the current price, percent off and price-check time.
 
 ## Deal categories
-- [Gaming keyboard & mouse deals](https://bluekoimedia.com/tech/deals/gaming-keyboards-mice/): Live Amazon deals on gaming keyboards and mice from Logitech, Razer, Corsair, HyperX and more, each checked against its 90-day median price.
-- [Monitor deals](https://bluekoimedia.com/tech/deals/monitors/): Live Amazon monitor deals — gaming, 4K, ultrawide and OLED — verified against each model's 90-day median price, never List Price.
-- [SSD & PC parts deals](https://bluekoimedia.com/tech/deals/ssds-pc-parts/): Live Amazon deals on SSDs, CPUs, GPUs and PC parts, checked against 90-day price history so you only see real drops.
-- [Headphone & earbud deals](https://bluekoimedia.com/tech/deals/audio-headphones/): Live Amazon deals on headphones and earbuds from Sony, JBL, Samsung, Apple and more, verified against each model's 90-day median price.
-- [Tablet deals](https://bluekoimedia.com/tech/deals/tablets/): Live Amazon tablet deals on iPad, Galaxy Tab, Fire and more, each checked against its 90-day median price before it's posted.
-- [Laptop deals](https://bluekoimedia.com/tech/deals/laptops/): Live Amazon laptop deals — MacBook, gaming and everyday laptops — verified against 90-day price history, never MSRP.
-- [Power bank & charger deals](https://bluekoimedia.com/tech/deals/power-chargers/): Live Amazon deals on power banks, USB-C chargers and cables from Anker, UGREEN, Belkin and more, checked against 90-day price history.
-- [Smart TV deals](https://bluekoimedia.com/tech/deals/smart-tvs/): Live Amazon smart TV deals on Samsung, LG, Sony, TCL, Hisense and more, each checked against its 90-day median price, never List Price.
-- [Smartwatch & fitness tracker deals](https://bluekoimedia.com/tech/deals/smartwatches-fitness-trackers/): Live Amazon deals on Apple Watch, Galaxy Watch, Garmin, Fitbit and other fitness trackers, verified against each model's 90-day median price.
-- [Unlocked smartphone deals](https://bluekoimedia.com/tech/deals/unlocked-smartphones/): Live Amazon deals on unlocked iPhone, Samsung Galaxy, Google Pixel and Motorola phones, checked against 90-day price history before they're posted.
-- [Gaming console & handheld deals](https://bluekoimedia.com/tech/deals/gaming-consoles/): Live Amazon deals on PlayStation 5, Xbox Series X|S, Nintendo Switch and handheld consoles, verified against their 90-day median price.
-- [Robot vacuum deals](https://bluekoimedia.com/tech/deals/robot-vacuums/): Live Amazon robot vacuum deals on iRobot Roomba, Roborock, Shark, eufy and Dreame, each checked against its 90-day median price.
-- [Streaming device deals](https://bluekoimedia.com/tech/deals/streaming-devices/): Live Amazon deals on Fire TV Stick, Roku, Chromecast with Google TV, Apple TV and Nvidia Shield, verified against 90-day price history.
-- [Prebuilt gaming PC deals](https://bluekoimedia.com/tech/deals/prebuilt-gaming-pcs/): Live Amazon prebuilt gaming PC deals from CyberPowerPC, Skytech, iBUYPOWER, MSI, ASUS and more, measured against the 90-day median, not inflated list prices.
-- [Security camera & video doorbell deals](https://bluekoimedia.com/tech/deals/security-cameras-doorbells/): Live Amazon deals on Ring, Blink, eufy, Arlo and Wyze security cameras and video doorbells, each checked against its 90-day median price.
-- [Camera & action cam deals](https://bluekoimedia.com/tech/deals/cameras-action-cams/): Live Amazon deals on mirrorless and compact cameras plus GoPro, DJI and Insta360 action cams, verified against 90-day price history.
-- [Console controller deals](https://bluekoimedia.com/tech/deals/console-controllers/): Live Amazon deals on PS5 DualSense, Xbox wireless and Nintendo Switch Pro controllers, checked against each model's 90-day median price.
-- [Soundbar deals](https://bluekoimedia.com/tech/deals/soundbars/): Live Amazon soundbar deals on Sonos, Bose, Samsung, LG, Sony and Vizio, each verified against its 90-day median price.
-- [Kindle & e-reader deals](https://bluekoimedia.com/tech/deals/e-readers-kindle/): Live Amazon deals on Kindle, Kindle Paperwhite, Kindle Scribe, Kobo and other e-readers, verified against 90-day price history.
-- [Graphics card (GPU) deals](https://bluekoimedia.com/tech/deals/graphics-cards/): Live Amazon graphics card deals on NVIDIA GeForce and AMD Radeon GPUs, held to a strict 25% under the 90-day median price.
+- [Gaming keyboard & mouse deals](https://bluekoimedia.com/tech/deals/gaming-keyboards-mice/): Live Amazon deals on gaming keyboards and mice from Logitech, Razer, Corsair, HyperX and more, each with the current price and the time we checked it.
+- [Monitor deals](https://bluekoimedia.com/tech/deals/monitors/): Live Amazon monitor deals — gaming, 4K, ultrawide and OLED, each with the current price and the time we checked it.
+- [SSD & PC parts deals](https://bluekoimedia.com/tech/deals/ssds-pc-parts/): Live Amazon deals on SSDs, CPUs, GPUs and PC parts, each with the current price and the time we checked it.
+- [Headphone & earbud deals](https://bluekoimedia.com/tech/deals/audio-headphones/): Live Amazon deals on headphones and earbuds from Sony, JBL, Samsung, Apple and more, each with the current price and the time we checked it.
+- [Tablet deals](https://bluekoimedia.com/tech/deals/tablets/): Live Amazon tablet deals on iPad, Galaxy Tab, Fire and more, each with the current price and the time we checked it.
+- [Laptop deals](https://bluekoimedia.com/tech/deals/laptops/): Live Amazon laptop deals — MacBook, gaming and everyday laptops, each with the current price and the time we checked it.
+- [Power bank & charger deals](https://bluekoimedia.com/tech/deals/power-chargers/): Live Amazon deals on power banks, USB-C chargers and cables from Anker, UGREEN, Belkin and more, each with the current price and the time we checked it.
+- [Smart TV deals](https://bluekoimedia.com/tech/deals/smart-tvs/): Live Amazon smart TV deals on Samsung, LG, Sony, TCL, Hisense and more, each with the current price and the time we checked it.
+- [Smartwatch & fitness tracker deals](https://bluekoimedia.com/tech/deals/smartwatches-fitness-trackers/): Live Amazon deals on Apple Watch, Galaxy Watch, Garmin, Fitbit and other fitness trackers, each with the current price and the time we checked it.
+- [Unlocked smartphone deals](https://bluekoimedia.com/tech/deals/unlocked-smartphones/): Live Amazon deals on unlocked iPhone, Samsung Galaxy, Google Pixel and Motorola phones, each with the current price and the time we checked it.
+- [Gaming console & handheld deals](https://bluekoimedia.com/tech/deals/gaming-consoles/): Live Amazon deals on PlayStation 5, Xbox Series X|S, Nintendo Switch and handheld consoles, each with the current price and the time we checked it.
+- [Robot vacuum deals](https://bluekoimedia.com/tech/deals/robot-vacuums/): Live Amazon robot vacuum deals on iRobot Roomba, Roborock, Shark, eufy and Dreame, each with the current price and the time we checked it.
+- [Streaming device deals](https://bluekoimedia.com/tech/deals/streaming-devices/): Live Amazon deals on Fire TV Stick, Roku, Chromecast with Google TV, Apple TV and Nvidia Shield, each with the current price and the time we checked it.
+- [Prebuilt gaming PC deals](https://bluekoimedia.com/tech/deals/prebuilt-gaming-pcs/): Live Amazon prebuilt gaming PC deals from CyberPowerPC, Skytech, iBUYPOWER, MSI, ASUS and more, each with the current price and the time we checked it.
+- [Security camera & video doorbell deals](https://bluekoimedia.com/tech/deals/security-cameras-doorbells/): Live Amazon deals on Ring, Blink, eufy, Arlo and Wyze security cameras and video doorbells, each with the current price and the time we checked it.
+- [Camera & action cam deals](https://bluekoimedia.com/tech/deals/cameras-action-cams/): Live Amazon deals on mirrorless and compact cameras plus GoPro, DJI and Insta360 action cams, each with the current price and the time we checked it.
+- [Console controller deals](https://bluekoimedia.com/tech/deals/console-controllers/): Live Amazon deals on PS5 DualSense, Xbox wireless and Nintendo Switch Pro controllers, each with the current price and the time we checked it.
+- [Soundbar deals](https://bluekoimedia.com/tech/deals/soundbars/): Live Amazon soundbar deals on Sonos, Bose, Samsung, LG, Sony and Vizio, each with the current price and the time we checked it.
+- [Kindle & e-reader deals](https://bluekoimedia.com/tech/deals/e-readers-kindle/): Live Amazon deals on Kindle, Kindle Paperwhite, Kindle Scribe, Kobo and other e-readers, each with the current price and the time we checked it.
+- [Graphics card (GPU) deals](https://bluekoimedia.com/tech/deals/graphics-cards/): Live Amazon graphics card deals on NVIDIA GeForce and AMD Radeon GPUs, each with the current price and the time we checked it.
 
 ## Guides
-- [Is This Amazon Tech Deal Real? 90-Day Low vs All-Time Low](https://bluekoimedia.com/tech/guides/is-this-amazon-tech-deal-real/): How to tell a real Amazon tech deal from a fake “% off”, what our labels mean, and a 60-second price-history check.
+- [Is This Amazon Tech Deal Worth Buying?](https://bluekoimedia.com/tech/guides/is-this-amazon-tech-deal-real/): A quick checklist for judging an Amazon tech deal, and what our labels mean.
 
 ## Buying guides
 - [All buying guides](https://bluekoimedia.com/tech/guides/): Index of plain-English tech buying guides.
@@ -44,12 +44,12 @@
 - [Headphones & Earbuds Under $50](https://bluekoimedia.com/tech/guides/best-headphones-and-earbuds-under-50/): How to choose headphones or earbuds under $50: fit, battery, noise cancelling, microphone and Bluetooth, plus today's verified Amazon audio deals.
 - [USB-C Chargers Under $40](https://bluekoimedia.com/tech/guides/best-usb-c-chargers-under-40/): How to choose a USB-C wall charger under $40: wattage, multiple ports, GaN and cables, plus today's verified Amazon charger deals.
 
-## How deals are verified
-- Median price = the 90-day median of Amazon's own selling price (Keepa). Percent off is always measured against the 90-day median, not List Price.
-- "💙 All-time low" = at or below the lowest Amazon-sold price on record for that exact ASIN. "🐟 90-day low" = at or below the lowest Amazon-sold price in the prior 90 days. "🌊 Lightning deal" = a time-limited Amazon Lightning Deal.
-- Prices are re-checked right before posting; the price on Amazon at checkout applies.
+## How deals are checked
+- Prices are re-checked right before posting and every card shows the time of that check (Pacific Time); the price on Amazon at checkout applies.
+- Percent off is never measured against List Price or MSRP.
+- "🌊 Lightning deal" = a time-limited Amazon Lightning Deal.
 
 ## Disclosure
-- As an Amazon Associate, Blue Koi Deals earns from qualifying purchases. Links to Amazon are affiliate links. We may also earn from other affiliate programs (Impact, CJ, Rakuten, eBay Partner Network).
-- [Privacy policy](https://bluekoimedia.com/tech/privacy/): What we collect (optional newsletter only), affiliate cookies, and GitHub Pages hosting logs.
+- As an Amazon Associate I earn from qualifying purchases. Links to Amazon are affiliate links. We may also earn from other affiliate programs (Impact, CJ, Rakuten, eBay Partner Network).
+- [Privacy policy](https://bluekoimedia.com/tech/privacy/): What we collect (optional newsletter only), affiliate cookies, and Cloudflare hosting logs.
 - [Affiliate disclosure](https://bluekoimedia.com/tech/disclosure/): How we label affiliate links and which programs we use.
