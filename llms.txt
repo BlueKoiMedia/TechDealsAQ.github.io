@@ -5,7 +5,7 @@
 ## Reviews and comparisons
 - [Home](https://bluekoimedia.com/tech/): Featured tech comparisons, browse-by-category links and a short strip of live deals.
 - [All comparisons](https://bluekoimedia.com/tech/compare/): Head-to-head tech comparisons. Each opens with the bottom line, then the research and sources. They are compiled from specs and published reviews, not hands-on testing.
-- [iPhone 18 Pro Max vs Galaxy S26 Ultra: Which $1,299 Flagship Should You Buy?](https://bluekoimedia.com/tech/compare/iphone-18-pro-max-vs-galaxy-s26-ultra/): iPhone 18 Pro Max vs Galaxy S26 Ultra: both start at $1,299. See specs, cameras, battery and software side by side to find the flagship that fits you.
+- [iPhone 18 Pro Max vs Galaxy S26 Ultra: Which Flagship Should You Buy?](https://bluekoimedia.com/tech/compare/iphone-18-pro-max-vs-galaxy-s26-ultra/): iPhone 18 Pro Max vs Galaxy S26 Ultra: see specs, cameras, battery and software side by side to find the flagship that fits you.
 
 ## Live deals
 - [Today's verified Amazon tech deals](https://bluekoimedia.com/tech/deals/): All live deals, refreshed about every 15 minutes, with the current price, percent off, koi tag (💙 all-time low / 🐟 90-day low / 🌊 lightning deal), and price-check time.
