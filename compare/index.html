@@ -94,7 +94,7 @@ body{font-size:17px}
 /* grid + cards */
 .grid{display:grid;grid-template-columns:1fr;gap:14px}
 @media(min-width:620px){.grid{grid-template-columns:repeat(2,1fr)}}@media(min-width:960px){.grid{grid-template-columns:repeat(3,1fr)}}@media(min-width:1200px){.grid{grid-template-columns:repeat(4,1fr)}}
-.deal{background:var(--card);border:1px solid var(--line);border-radius:18px;display:grid;grid-template-columns:112px 1fr;grid-template-areas:"media info" "proof proof" "meta meta" "act act";column-gap:12px;padding:12px;box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease,border-color .18s;position:relative}
+.deal{background:var(--card);border:1px solid var(--line);border-radius:18px;display:grid;grid-template-columns:1fr;grid-template-areas:"info" "proof" "meta" "act";padding:12px;box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease,border-color .18s;position:relative}
 @media(min-width:620px){.deal{grid-template-columns:1fr;grid-template-rows:auto auto auto 1fr auto;grid-template-areas:"media" "info" "proof" "meta" "act";padding:0;overflow:hidden}}
 @media(hover:hover){.deal:hover{transform:translateY(-3px);box-shadow:var(--shadow-h);border-color:#d3d8e6}}
 .deal.old{background:#fcfcfd}
