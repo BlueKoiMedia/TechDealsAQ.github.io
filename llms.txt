@@ -1,10 +1,10 @@
 # Blue Koi Deals
 
-> Tech comparisons that open with the bottom line, plus a live feed of Amazon deals. Fresh Amazon tech deals, re-checked and timestamped: laptops, TVs, headphones, phones, smartwatches, robot vacuums, GPUs and more. Prices are re-checked right before posting, never compared with an inflated List Price or MSRP, and each card shows the time its price was checked (Pacific Time).
+> Tech comparisons that end with the bottom line, plus a live feed of Amazon deals. Fresh Amazon tech deals, re-checked and timestamped: laptops, TVs, headphones, phones, smartwatches, robot vacuums, GPUs and more. Prices are re-checked right before posting, never compared with an inflated List Price or MSRP, and each card shows the time its price was checked (Pacific Time).
 
 ## Reviews and comparisons
 - [Home](https://bluekoimedia.com/tech/): Featured tech comparisons, browse-by-category links and a short strip of live deals.
-- [All comparisons](https://bluekoimedia.com/tech/compare/): Head-to-head tech comparisons. Each opens with the bottom line, then the research and sources. They are compiled from specs and published reviews, not hands-on testing.
+- [All comparisons](https://bluekoimedia.com/tech/compare/): Head-to-head tech comparisons. Each shows the research and sources, then ends with the bottom line. They are compiled from specs and published reviews, not hands-on testing.
 - [iPhone 18 Pro Max vs Galaxy S26 Ultra: Which Flagship Should You Buy?](https://bluekoimedia.com/tech/compare/iphone-18-pro-max-vs-galaxy-s26-ultra/): iPhone 18 Pro Max vs Galaxy S26 Ultra: see specs, cameras, battery and software side by side to find the flagship that fits you.
 
 ## Live deals
