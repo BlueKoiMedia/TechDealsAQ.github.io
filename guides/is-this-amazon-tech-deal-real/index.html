@@ -31,6 +31,22 @@ h2{font-size:24px;line-height:1.2;margin:32px 0 10px;letter-spacing:-.02em}
 .nav{display:flex;gap:2px;flex-wrap:wrap;max-width:100%}
 .nav a{color:#c9d1e4;text-decoration:none;font-weight:650;font-size:14px;padding:8px 12px;border-radius:10px;white-space:nowrap}
 .nav a:hover{background:rgba(255,255,255,.08);color:#fff}.nav a[aria-current]{color:#fff;background:rgba(124,124,255,.2)}
+
+/* Site fixes Dec 13 2026: mobile menu button, larger/darker body text */
+.navtoggle,.navbtn{display:none}
+.navbtn{cursor:pointer;align-items:center;gap:8px;color:#fff;font-weight:700;font-size:15px;padding:8px 12px;border:1px solid rgba(255,255,255,.22);border-radius:10px;min-height:40px}
+.navbars,.navbars::before,.navbars::after{display:block;width:18px;height:2px;background:#fff;border-radius:2px;position:relative}
+.navbars::before,.navbars::after{content:"";position:absolute;left:0}.navbars::before{top:-6px}.navbars::after{top:6px}
+@media(max-width:600px){
+.hbar{flex-wrap:nowrap;position:relative}
+.navtoggle{position:absolute;width:1px;height:1px;opacity:0}
+.navbtn{display:inline-flex;margin-left:auto}
+.navtoggle:focus-visible+.navbtn{outline:2px solid #fff;outline-offset:2px}
+.hbar>.nav{display:none}
+.navtoggle:checked~.nav{display:flex;flex-direction:column;position:absolute;right:0;top:calc(100% + 8px);width:min(280px,calc(100vw - 32px));background:#0f1629;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:8px;z-index:50;box-shadow:0 12px 30px rgba(0,0,0,.35);margin:0}
+.navtoggle:checked~.nav a{padding:12px;font-size:16px}
+}
+body{font-size:17px}
 @media(max-width:640px){.hbar{padding:10px 16px 8px}.nav{width:100%;margin:0 -8px}.nav a{padding:7px 9px;font-size:13.5px;min-height:32px}}
 /* hero */
 .hero{background:radial-gradient(900px 420px at 88% -20%,rgba(124,124,255,.38),transparent 62%),radial-gradient(700px 320px at -5% 125%,rgba(16,185,129,.2),transparent 60%),var(--night);color:#fff;padding:14px 0 22px}
@@ -185,7 +201,7 @@ twq('config','rmys4');
 <a class=skip href='#short-answer'>Skip to content</a>
 <header class=site-head><div class='wrap hbar'>
 <a class=brand href='https://bluekoimedia.com/' aria-label='Blue Koi Deals home (all categories)'><img class=klogo src='https://bluekoimedia.com/koi-logo.png' width=34 height=34 alt=''><span>Blue Koi <b>Deals</b></span></a>
-<nav class=nav aria-label='Main'><a href='/compare/'>Reviews &amp; Comparisons</a><a href='/guides/'>Guides</a><a href='/deals/'>Deals</a><a href='https://bluekoimedia.com/gifts/'>🎁 Gifts</a></nav>
+<input type=checkbox id=navtoggle class=navtoggle aria-label='Menu'><label for=navtoggle class=navbtn><span class=navbars aria-hidden=true></span>Menu</label><nav class=nav aria-label='Main'><a href='/compare/'>Reviews &amp; Comparisons</a><a href='/guides/'>Guides</a><a href='/deals/'>Deals</a><a href='https://bluekoimedia.com/gifts/'>🎁 Gifts</a></nav>
 </div></header>
 <main class='wrap guide'>
 <nav class=crumbs aria-label=Breadcrumb><a href='https://bluekoimedia.com/'>Blue Koi Deals</a> · <a href='/'>Tech</a> · <span>Guides</span> · <span>Deal checklist</span></nav>
@@ -227,74 +243,74 @@ twq('config','rmys4');
 <p class=small>Prices as of Dec 13, 8:14 AM PT. Availability can change; the price on Amazon at checkout applies.</p>
 <div class=grid><article class='deal' id='deal-B0DCPX2M8N' data-asin='B0DCPX2M8N' data-cat='robovac' data-price='379.99' data-pct='68' data-ts='1797109713' data-low='1' data-old='0' data-search='shark powerdetect robot vacuum &amp; mop combo, 60-day self-empty, av2800ze shark b0dcpx2m8n robot vacuums'>
 <div class=info><div class=badges><span class=pct>-68%</span></div><div class=kick><span>🤖 Robot vacuums</span><span class=brandpill>Shark</span></div>
-<h3 class=title><a href='https://www.amazon.com/dp/B0DCPX2M8N?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' title='Shark PowerDetect Robot Vacuum &amp; Mop Combo, 60-Day Self-Empty, AV2800ZE'>Shark PowerDetect Robot Vacuum &amp; Mop Combo</a></h3>
+<h3 class=title><a href='https://www.amazon.com/dp/B0DCPX2M8N?tag=bluekoimedia-20' target=_blank rel='sponsored nofollow noopener' title='Shark PowerDetect Robot Vacuum &amp; Mop Combo, 60-Day Self-Empty, AV2800ZE'>Shark PowerDetect Robot Vacuum &amp; Mop Combo</a></h3>
 <div class=pricing><span class=now>$379.99</span></div></div>
 
 <div class=meta><span>Price as of Dec 12, 1:08 PM PT · <a class=details href='/disclosure/#prices'>Details</a></span></div>
-<div class=actions><a class=cta href='https://www.amazon.com/dp/B0DCPX2M8N?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' aria-label='Get deal on Amazon: Shark PowerDetect Robot Vacuum &amp; Mop Combo, 60-Day Self-Empty, AV2800ZE'>Get Deal on Amazon →</a>
+<div class=actions><a class=cta href='https://www.amazon.com/dp/B0DCPX2M8N?tag=bluekoimedia-20' target=_blank rel='sponsored nofollow noopener' aria-label='Get deal on Amazon: Shark PowerDetect Robot Vacuum &amp; Mop Combo, 60-Day Self-Empty, AV2800ZE'>Get Deal on Amazon →</a>
 <button class=ubtn type=button data-save='B0DCPX2M8N' aria-pressed=false aria-label='Save this deal'><span class=ic aria-hidden=true>♡</span><span class=ul>Save</span></button>
 <button class=ubtn type=button data-copy='https://bluekoimedia.com/tech/deals/#deal-B0DCPX2M8N' aria-label='Copy link to this deal'><span class=ic aria-hidden=true>🔗</span><span class=ul>Copy link</span></button></div>
 </article><article class='deal' id='deal-B08F6DWKQP' data-asin='B08F6DWKQP' data-cat='security' data-price='79.99' data-pct='56' data-ts='1797099154' data-low='1' data-old='0' data-search='ring floodlight cam wired plus (2nd gen), home or business security, black ring b08f6dwkqp security cameras &amp; doorbells'>
 <div class=info><div class=badges><span class=pct>-56%</span></div><div class=kick><span>📹 Security cameras &amp; doorbells</span><span class=brandpill>Ring</span></div>
-<h3 class=title><a href='https://www.amazon.com/dp/B08F6DWKQP?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' title='Ring Floodlight Cam Wired Plus (2nd Gen), Home or business security, Black'>Ring Floodlight Cam Wired Plus</a></h3>
+<h3 class=title><a href='https://www.amazon.com/dp/B08F6DWKQP?tag=bluekoimedia-20' target=_blank rel='sponsored nofollow noopener' title='Ring Floodlight Cam Wired Plus (2nd Gen), Home or business security, Black'>Ring Floodlight Cam Wired Plus</a></h3>
 <div class=pricing><span class=now>$79.99</span></div></div>
 
 <div class=meta><span>Price as of Dec 12, 10:12 AM PT · <a class=details href='/disclosure/#prices'>Details</a></span></div>
-<div class=actions><a class=cta href='https://www.amazon.com/dp/B08F6DWKQP?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' aria-label='Get deal on Amazon: Ring Floodlight Cam Wired Plus (2nd Gen), Home or business security, Black'>Get Deal on Amazon →</a>
+<div class=actions><a class=cta href='https://www.amazon.com/dp/B08F6DWKQP?tag=bluekoimedia-20' target=_blank rel='sponsored nofollow noopener' aria-label='Get deal on Amazon: Ring Floodlight Cam Wired Plus (2nd Gen), Home or business security, Black'>Get Deal on Amazon →</a>
 <button class=ubtn type=button data-save='B08F6DWKQP' aria-pressed=false aria-label='Save this deal'><span class=ic aria-hidden=true>♡</span><span class=ul>Save</span></button>
 <button class=ubtn type=button data-copy='https://bluekoimedia.com/tech/deals/#deal-B08F6DWKQP' aria-label='Copy link to this deal'><span class=ic aria-hidden=true>🔗</span><span class=ul>Copy link</span></button></div>
 </article><article class='deal' id='deal-B0DCZG33ZJ' data-asin='B0DCZG33ZJ' data-cat='power' data-price='11.79' data-pct='51' data-ts='1797131964' data-low='1' data-old='0' data-search='amazon basics 65w fast charging usb-c nano gan wall charger, 1-port pd 3.1 for laptops, tablets, phones, white amazon basics b0dczg33zj power banks &amp; chargers'>
 <div class=info><div class=badges><span class=pct>-51%</span></div><div class=kick><span>🔋 Power banks &amp; chargers</span><span class=brandpill>Amazon Basics</span></div>
-<h3 class=title><a href='https://www.amazon.com/dp/B0DCZG33ZJ?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' title='Amazon Basics 65W Fast Charging USB-C Nano GaN Wall Charger, 1-Port PD 3.1 for Laptops, Tablets, Phones, White'>Amazon Basics 65W Fast Charging USB-C Nano GaN Wall Charger</a></h3>
+<h3 class=title><a href='https://www.amazon.com/dp/B0DCZG33ZJ?tag=bluekoimedia-20' target=_blank rel='sponsored nofollow noopener' title='Amazon Basics 65W Fast Charging USB-C Nano GaN Wall Charger, 1-Port PD 3.1 for Laptops, Tablets, Phones, White'>Amazon Basics 65W Fast Charging USB-C Nano GaN Wall Charger</a></h3>
 <div class=pricing><span class=now>$11.79</span></div></div>
 
 <div class=meta><span>Price as of Dec 12, 7:19 PM PT · <a class=details href='/disclosure/#prices'>Details</a></span></div>
-<div class=actions><a class=cta href='https://www.amazon.com/dp/B0DCZG33ZJ?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' aria-label='Get deal on Amazon: Amazon Basics 65W Fast Charging USB-C Nano GaN Wall Charger, 1-Port PD 3.1 for Laptops, Tablets, Phones, White'>Get Deal on Amazon →</a>
+<div class=actions><a class=cta href='https://www.amazon.com/dp/B0DCZG33ZJ?tag=bluekoimedia-20' target=_blank rel='sponsored nofollow noopener' aria-label='Get deal on Amazon: Amazon Basics 65W Fast Charging USB-C Nano GaN Wall Charger, 1-Port PD 3.1 for Laptops, Tablets, Phones, White'>Get Deal on Amazon →</a>
 <button class=ubtn type=button data-save='B0DCZG33ZJ' aria-pressed=false aria-label='Save this deal'><span class=ic aria-hidden=true>♡</span><span class=ul>Save</span></button>
 <button class=ubtn type=button data-copy='https://bluekoimedia.com/tech/deals/#deal-B0DCZG33ZJ' aria-label='Copy link to this deal'><span class=ic aria-hidden=true>🔗</span><span class=ul>Copy link</span></button></div>
 </article><article class='deal' id='deal-B0DC93K4NW' data-asin='B0DC93K4NW' data-cat='streaming' data-price='99.99' data-pct='50' data-ts='1797177070' data-low='1' data-old='0' data-search='amazon echo show 8 (newest model), vibrant hd 8.7&quot; display with spatial audio, designed for alexa+, glacier white amazon b0dc93k4nw streaming devices'>
 <div class=info><div class=badges><span class=pct>-50%</span></div><div class=kick><span>▶️ Streaming devices</span><span class=brandpill>Amazon</span></div>
-<h3 class=title><a href='https://www.amazon.com/dp/B0DC93K4NW?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' title='Amazon Echo Show 8 (newest model), Vibrant HD 8.7&quot; display with spatial audio'>Amazon Echo Show 8</a></h3>
+<h3 class=title><a href='https://www.amazon.com/dp/B0DC93K4NW?tag=bluekoimedia-20' target=_blank rel='sponsored nofollow noopener' title='Amazon Echo Show 8 (newest model), Vibrant HD 8.7&quot; display with spatial audio'>Amazon Echo Show 8</a></h3>
 <div class=pricing><span class=now>$99.99</span></div></div>
 
 <div class=meta><span>Price as of Dec 13, 7:51 AM PT · <a class=details href='/disclosure/#prices'>Details</a></span></div>
-<div class=actions><a class=cta href='https://www.amazon.com/dp/B0DC93K4NW?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' aria-label='Get deal on Amazon: Amazon Echo Show 8 (newest model), Vibrant HD 8.7&quot; display with spatial audio'>Get Deal on Amazon →</a>
+<div class=actions><a class=cta href='https://www.amazon.com/dp/B0DC93K4NW?tag=bluekoimedia-20' target=_blank rel='sponsored nofollow noopener' aria-label='Get deal on Amazon: Amazon Echo Show 8 (newest model), Vibrant HD 8.7&quot; display with spatial audio'>Get Deal on Amazon →</a>
 <button class=ubtn type=button data-save='B0DC93K4NW' aria-pressed=false aria-label='Save this deal'><span class=ic aria-hidden=true>♡</span><span class=ul>Save</span></button>
 <button class=ubtn type=button data-copy='https://bluekoimedia.com/tech/deals/#deal-B0DC93K4NW' aria-label='Copy link to this deal'><span class=ic aria-hidden=true>🔗</span><span class=ul>Copy link</span></button></div>
 </article><article class='deal' id='deal-B0G6LGJW6D' data-asin='B0G6LGJW6D' data-cat='audio' data-price='109.00' data-pct='45' data-ts='1797128318' data-low='1' data-old='0' data-search='nothing headphone (a) 2026 new, adaptive active noise cancelling headphones, wireless over ear bluetooth 5.4 anc headset with ldac hi-res, 5 hd mics ultra bass via app, 135 hours playtime, yellow nothing b0g6lgjw6d headphones &amp; earbuds'>
 <div class=info><div class=badges><span class=pct>-45%</span></div><div class=kick><span>🎧 Headphones &amp; earbuds</span><span class=brandpill>Nothing</span></div>
-<h3 class=title><a href='https://www.amazon.com/dp/B0G6LGJW6D?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' title='Nothing Headphone (a) 2026 New, Adaptive Active Noise Cancelling Headphones'>Nothing Headphone</a></h3>
+<h3 class=title><a href='https://www.amazon.com/dp/B0G6LGJW6D?tag=bluekoimedia-20' target=_blank rel='sponsored nofollow noopener' title='Nothing Headphone (a) 2026 New, Adaptive Active Noise Cancelling Headphones'>Nothing Headphone</a></h3>
 <div class=pricing><span class=now>$109.00</span></div></div>
 
 <div class=meta><span>Price as of Dec 12, 6:18 PM PT · <a class=details href='/disclosure/#prices'>Details</a></span></div>
-<div class=actions><a class=cta href='https://www.amazon.com/dp/B0G6LGJW6D?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' aria-label='Get deal on Amazon: Nothing Headphone (a) 2026 New, Adaptive Active Noise Cancelling Headphones'>Get Deal on Amazon →</a>
+<div class=actions><a class=cta href='https://www.amazon.com/dp/B0G6LGJW6D?tag=bluekoimedia-20' target=_blank rel='sponsored nofollow noopener' aria-label='Get deal on Amazon: Nothing Headphone (a) 2026 New, Adaptive Active Noise Cancelling Headphones'>Get Deal on Amazon →</a>
 <button class=ubtn type=button data-save='B0G6LGJW6D' aria-pressed=false aria-label='Save this deal'><span class=ic aria-hidden=true>♡</span><span class=ul>Save</span></button>
 <button class=ubtn type=button data-copy='https://bluekoimedia.com/tech/deals/#deal-B0G6LGJW6D' aria-label='Copy link to this deal'><span class=ic aria-hidden=true>🔗</span><span class=ul>Copy link</span></button></div>
 </article><article class='deal' id='deal-B0DVRJGX6T' data-asin='B0DVRJGX6T' data-cat='controllers' data-price='23.69' data-pct='41' data-ts='1797119460' data-low='1' data-old='0' data-search='powera advantage plus wired controller for xbox series x|s - night blossom, officially licensed, adjustable height thumbsticks, hall effect, mappable buttons, works with xbox one and windows 10/11 pc powera b0dvrjgx6t console controllers'>
 <div class=info><div class=badges><span class=pct>-41%</span></div><div class=kick><span>🕹️ Console controllers</span><span class=brandpill>PowerA</span></div>
-<h3 class=title><a href='https://www.amazon.com/dp/B0DVRJGX6T?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' title='PowerA Advantage Plus Wired Controller for Xbox Series X|S'>PowerA Advantage Plus Wired Controller for Xbox Series X|S</a></h3>
+<h3 class=title><a href='https://www.amazon.com/dp/B0DVRJGX6T?tag=bluekoimedia-20' target=_blank rel='sponsored nofollow noopener' title='PowerA Advantage Plus Wired Controller for Xbox Series X|S'>PowerA Advantage Plus Wired Controller for Xbox Series X|S</a></h3>
 <div class=pricing><span class=now>$23.69</span></div></div>
 
 <div class=meta><span>Price as of Dec 12, 3:51 PM PT · <a class=details href='/disclosure/#prices'>Details</a></span></div>
-<div class=actions><a class=cta href='https://www.amazon.com/dp/B0DVRJGX6T?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' aria-label='Get deal on Amazon: PowerA Advantage Plus Wired Controller for Xbox Series X|S'>Get Deal on Amazon →</a>
+<div class=actions><a class=cta href='https://www.amazon.com/dp/B0DVRJGX6T?tag=bluekoimedia-20' target=_blank rel='sponsored nofollow noopener' aria-label='Get deal on Amazon: PowerA Advantage Plus Wired Controller for Xbox Series X|S'>Get Deal on Amazon →</a>
 <button class=ubtn type=button data-save='B0DVRJGX6T' aria-pressed=false aria-label='Save this deal'><span class=ic aria-hidden=true>♡</span><span class=ul>Save</span></button>
 <button class=ubtn type=button data-copy='https://bluekoimedia.com/tech/deals/#deal-B0DVRJGX6T' aria-label='Copy link to this deal'><span class=ic aria-hidden=true>🔗</span><span class=ul>Copy link</span></button></div>
 </article><article class='deal' id='deal-B0CGVSKR1G' data-asin='B0CGVSKR1G' data-cat='ereaders' data-price='169.99' data-pct='41' data-ts='1797106850' data-low='1' data-old='0' data-search='amazon kindle colorsoft 16 gb (2024 model) – with color display that brings covers and content to life, now highlight in color – no ads – black amazon b0cgvskr1g e-readers (kindle)'>
 <div class=info><div class=badges><span class=pct>-41%</span></div><div class=kick><span>📖 E-readers (Kindle)</span><span class=brandpill>Amazon</span></div>
-<h3 class=title><a href='https://www.amazon.com/dp/B0CGVSKR1G?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' title='Amazon Kindle Colorsoft 16 GB (2024 model)'>Amazon Kindle Colorsoft 16 GB</a></h3>
+<h3 class=title><a href='https://www.amazon.com/dp/B0CGVSKR1G?tag=bluekoimedia-20' target=_blank rel='sponsored nofollow noopener' title='Amazon Kindle Colorsoft 16 GB (2024 model)'>Amazon Kindle Colorsoft 16 GB</a></h3>
 <div class=pricing><span class=now>$169.99</span></div></div>
 
 <div class=meta><span>Price as of Dec 12, 12:20 PM PT · <a class=details href='/disclosure/#prices'>Details</a></span></div>
-<div class=actions><a class=cta href='https://www.amazon.com/dp/B0CGVSKR1G?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' aria-label='Get deal on Amazon: Amazon Kindle Colorsoft 16 GB (2024 model)'>Get Deal on Amazon →</a>
+<div class=actions><a class=cta href='https://www.amazon.com/dp/B0CGVSKR1G?tag=bluekoimedia-20' target=_blank rel='sponsored nofollow noopener' aria-label='Get deal on Amazon: Amazon Kindle Colorsoft 16 GB (2024 model)'>Get Deal on Amazon →</a>
 <button class=ubtn type=button data-save='B0CGVSKR1G' aria-pressed=false aria-label='Save this deal'><span class=ic aria-hidden=true>♡</span><span class=ul>Save</span></button>
 <button class=ubtn type=button data-copy='https://bluekoimedia.com/tech/deals/#deal-B0CGVSKR1G' aria-label='Copy link to this deal'><span class=ic aria-hidden=true>🔗</span><span class=ul>Copy link</span></button></div>
 </article><article class='deal' id='deal-B0CT5HHY77' data-asin='B0CT5HHY77' data-cat='controllers' data-price='24.99' data-pct='38' data-ts='1797178464' data-low='1' data-old='0' data-search='powera advantage wired controller for xbox series x|s and windows 10/11 – fortnite midas, gamepad, wired video game controller, gaming controller, usb-c, works with xbox one, officially licensed, bonus virtual item included. powera b0ct5hhy77 console controllers'>
 <div class=info><div class=badges><span class=pct>-38%</span></div><div class=kick><span>🕹️ Console controllers</span><span class=brandpill>PowerA</span></div>
-<h3 class=title><a href='https://www.amazon.com/dp/B0CT5HHY77?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' title='PowerA Advantage Wired Controller for Xbox Series X|S and Windows 10/11'>PowerA Advantage Wired Controller for Xbox Series X|S and</a></h3>
+<h3 class=title><a href='https://www.amazon.com/dp/B0CT5HHY77?tag=bluekoimedia-20' target=_blank rel='sponsored nofollow noopener' title='PowerA Advantage Wired Controller for Xbox Series X|S and Windows 10/11'>PowerA Advantage Wired Controller for Xbox Series X|S and</a></h3>
 <div class=pricing><span class=now>$24.99</span></div></div>
 
 <div class=meta><span>Price as of Dec 13, 8:14 AM PT · <a class=details href='/disclosure/#prices'>Details</a></span></div>
-<div class=actions><a class=cta href='https://www.amazon.com/dp/B0CT5HHY77?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' aria-label='Get deal on Amazon: PowerA Advantage Wired Controller for Xbox Series X|S and Windows 10/11'>Get Deal on Amazon →</a>
+<div class=actions><a class=cta href='https://www.amazon.com/dp/B0CT5HHY77?tag=bluekoimedia-20' target=_blank rel='sponsored nofollow noopener' aria-label='Get deal on Amazon: PowerA Advantage Wired Controller for Xbox Series X|S and Windows 10/11'>Get Deal on Amazon →</a>
 <button class=ubtn type=button data-save='B0CT5HHY77' aria-pressed=false aria-label='Save this deal'><span class=ic aria-hidden=true>♡</span><span class=ul>Save</span></button>
 <button class=ubtn type=button data-copy='https://bluekoimedia.com/tech/deals/#deal-B0CT5HHY77' aria-label='Copy link to this deal'><span class=ic aria-hidden=true>🔗</span><span class=ul>Copy link</span></button></div>
 </article></div>
@@ -309,7 +325,7 @@ twq('config','rmys4');
 <footer class=site-foot><div class=wrap>
 <div class='fgrid rv'>
 <div class=fbrand><a class=brand href='https://bluekoimedia.com/' aria-label='Blue Koi Deals home (all categories)'><img class=klogo src='https://bluekoimedia.com/koi-logo.png' width=34 height=34 alt=''><span>Blue Koi <b>Deals</b></span></a>
-<p>Tech comparisons that give you the bottom line first, plus Amazon deals re-checked all day.</p><style>.site-foot .nlquiet{margin:14px 0 0;font-size:12.5px;color:#8d97b0}.site-foot .nlquiet a{color:#aeb7cf;text-decoration:underline}</style><p class=nlquiet>Optional: <a href='https://buttondown.com/bluekoideals' rel=noopener target=_blank>daily deals email</a></p></div>
+<p>Tech comparisons that give you the bottom line first, plus Amazon deals re-checked all day.</p><style>.site-foot .nlmini{margin-top:16px}.site-foot .nlmini h2{margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#aeb7cf}.site-foot .nlmini .nlf{display:flex;gap:8px;flex-wrap:wrap}.site-foot .nlmini .nlf input[type=email]{flex:1 1 160px;min-width:0;font:inherit;font-size:15px;padding:10px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:#0f1629;color:#fff}.site-foot .nlmini .nlf button{font:inherit;font-weight:750;padding:10px 16px;border:0;border-radius:12px;background:var(--brand,#4f46e5);color:#fff;cursor:pointer}.site-foot .nlmini .nlc{display:block;font-size:12px;color:#aeb7cf;margin-top:8px}</style><div class=nlmini><h2>Get the deals email</h2><form class=nlf action='https://buttondown.com/api/emails/embed-subscribe/bluekoideals' method=post target=_blank><label class=sr for='nl-email-foot' style='position:absolute;left:-9999px'>Email address</label><input id='nl-email-foot' type=email name=email required autocomplete=email placeholder='you@example.com'><input type=hidden value=1 name=embed><button type=submit>Subscribe</button></form><small class=nlc>One email a day with the best verified Amazon tech deals. Free; unsubscribe any time. Emails include Amazon affiliate links; we may earn from qualifying purchases.</small></div></div>
 <style>.fgrid.rv{grid-template-columns:1fr}@media(min-width:820px){.fgrid.rv{grid-template-columns:1.1fr 1.2fr 1.8fr 1fr 1fr}}</style><nav aria-label='Reviews'><h2>Reviews</h2><ul><li><a href='/compare/'>All comparisons</a></li><li><a href='/compare/iphone-18-pro-max-vs-galaxy-s26-ultra/'>iPhone 18 Pro Max vs Galaxy S26 Ultra</a></li></ul></nav>
 <nav class=fcats aria-label='Deal categories'><h2>Shop deals</h2><ul><li><a href='/deals/'>All live deals</a></li><li><a href='/deals/audio-headphones/'>Headphones &amp; earbuds deals</a></li><li><a href='/deals/power-chargers/'>Power banks &amp; chargers deals</a></li><li><a href='/deals/smart-tvs/'>Smart TVs deals</a></li><li><a href='/deals/smartwatches-fitness-trackers/'>Smartwatches &amp; fitness trackers deals</a></li><li><a href='/deals/unlocked-smartphones/'>Unlocked smartphones deals</a></li><li><a href='/deals/robot-vacuums/'>Robot vacuums deals</a></li><li><a href='/deals/streaming-devices/'>Streaming devices deals</a></li><li><a href='/deals/security-cameras-doorbells/'>Security cameras &amp; doorbells deals</a></li><li><a href='/deals/console-controllers/'>Console controllers deals</a></li><li><a href='/deals/e-readers-kindle/'>E-readers (Kindle) deals</a></li></ul></nav>
 <nav aria-label='Guides'><h2>Learn</h2><ul><li><a href='/guides/'>All buying guides</a></li><li><a href='/guides/best-power-banks-under-50/'>Power banks under $50</a></li><li><a href='/guides/best-budget-1440p-monitors/'>Budget 1440p monitors for gaming and work</a></li><li><a href='/guides/best-gaming-mice-under-50/'>Gaming mice under $50</a></li><li><a href='/guides/best-gaming-keyboards-under-50/'>Gaming keyboards under $50</a></li><li><a href='/guides/best-headphones-and-earbuds-under-50/'>Headphones and earbuds under $50</a></li><li><a href='/guides/best-usb-c-chargers-under-40/'>USB-C chargers under $40</a></li><li><a href='/guides/is-this-amazon-tech-deal-real/'>Deal checklist</a></li><li><a href='/deals/#how'>How we verify deals</a></li><li><a href='https://bluekoimedia.com/gifts/'>Holiday gift guide</a></li><li><a href='https://bluekoimedia.com/about/'>About Blue Koi Deals</a></li><li><a href='/llms.txt'>llms.txt</a></li></ul></nav>
