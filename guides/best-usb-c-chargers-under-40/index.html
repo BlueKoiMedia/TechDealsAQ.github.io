@@ -292,4 +292,11 @@ window.addEventListener('storage',function(e){if(e.key===KEY){saved=load();paint
 paintSaved();apply();setTimeout(focusHash,80);
 })();
 </script>
-</body></html>
+<script data-bkd-clicks>(function(){var U="https://bluekoimedia.com/api/c",R=/\/(?:dp|gp\/product)\/([A-Za-z0-9]{10})(?:[\/?#]|$)/,H=/^https?:\/\/(?:[a-z0-9-]+\.)*amazon\.com\//i;
+function slot(a){var c=typeof a.className==='string'?' '+a.className+' ':'';if(c.indexOf(' cta ')>-1)return 'cta';if(c.indexOf(' title ')>-1)return 'title';if(c.indexOf(' buy ')>-1)return 'buy';return a.querySelector('img')?'img':'link';}
+function send(a){try{var h=a.getAttribute('href')||'';if(!H.test(h))return;var m=R.exec(h);if(!m)return;var t=/[?&]tag=([^&#]+)/.exec(h);
+var b=JSON.stringify({a:m[1].toUpperCase(),p:location.pathname,s:slot(a),t:t?decodeURIComponent(t[1]):''});
+if(navigator.sendBeacon){navigator.sendBeacon(U,new Blob([b],{type:'text/plain;charset=UTF-8'}));}
+else if(window.fetch){fetch(U,{method:'POST',body:b,keepalive:true,mode:'no-cors',credentials:'omit',headers:{'Content-Type':'text/plain'}});}}catch(e){}}
+function on(e){var n=e.target;while(n&&n.nodeType===1){if(n.tagName==='A'){send(n);return;}n=n.parentNode;}}
+document.addEventListener('click',on,true);document.addEventListener('auxclick',function(e){if(e.button===1)on(e);},true);})();</script></body></html>
