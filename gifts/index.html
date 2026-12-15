@@ -215,7 +215,7 @@ twq('config','rmys4');
 <nav class=crumbs aria-label=Breadcrumb><a href='https://bluekoimedia.com/'>Blue Koi Deals</a> · <span>Gift guide</span></nav>
 <h1>🎁 Tech gift ideas by budget</h1>
 <p class=intro>Fresh Amazon price drops on gift-friendly tech, sorted by budget. Every pick comes from our live deal feed and shows the current price and when we checked it. Holiday delivery dates vary by item, so check the arrival date on Amazon before you order.</p>
-<span class=status><i aria-hidden=true></i>Updated Dec 15, 8:21 AM PT · rebuilt about every 15 minutes</span>
+<span class=status><i aria-hidden=true></i>Updated Dec 15, 8:31 AM PT · rebuilt about every 15 minutes</span>
 <div class=bjump><a href='#under-50'>Under $50</a><a href='#under-100'>Under $100</a></div>
 </div></section>
 <main class=wrap id=gifts>
@@ -335,4 +335,11 @@ window.addEventListener('storage',function(e){if(e.key===KEY){saved=load();paint
 paintSaved();apply();setTimeout(focusHash,80);
 })();
 </script>
-</body></html>
+<script data-bkd-clicks>(function(){var U="https://bluekoimedia.com/api/c",R=/\/(?:dp|gp\/product)\/([A-Za-z0-9]{10})(?:[\/?#]|$)/,H=/^https?:\/\/(?:[a-z0-9-]+\.)*amazon\.com\//i;
+function slot(a){var c=typeof a.className==='string'?' '+a.className+' ':'';if(c.indexOf(' cta ')>-1)return 'cta';if(c.indexOf(' title ')>-1)return 'title';if(c.indexOf(' buy ')>-1)return 'buy';return a.querySelector('img')?'img':'link';}
+function send(a){try{var h=a.getAttribute('href')||'';if(!H.test(h))return;var m=R.exec(h);if(!m)return;var t=/[?&]tag=([^&#]+)/.exec(h);
+var b=JSON.stringify({a:m[1].toUpperCase(),p:location.pathname,s:slot(a),t:t?decodeURIComponent(t[1]):''});
+if(navigator.sendBeacon){navigator.sendBeacon(U,new Blob([b],{type:'text/plain;charset=UTF-8'}));}
+else if(window.fetch){fetch(U,{method:'POST',body:b,keepalive:true,mode:'no-cors',credentials:'omit',headers:{'Content-Type':'text/plain'}});}}catch(e){}}
+function on(e){var n=e.target;while(n&&n.nodeType===1){if(n.tagName==='A'){send(n);return;}n=n.parentNode;}}
+document.addEventListener('click',on,true);document.addEventListener('auxclick',function(e){if(e.button===1)on(e);},true);})();</script></body></html>
