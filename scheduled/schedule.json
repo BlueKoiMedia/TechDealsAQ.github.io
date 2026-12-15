@@ -1,0 +1,104 @@
+{
+ "version": 1,
+ "articles": [
+  {
+   "slug": "iphone-18-pro-max-vs-galaxy-s26-ultra",
+   "title": "iPhone 18 Pro Max vs Galaxy S26 Ultra: Which Flagship Should You Buy?",
+   "card_title": "iPhone 18 Pro Max vs Galaxy S26 Ultra",
+   "category": "Phones",
+   "pill": "📱 Phones",
+   "date": "December 11, 2026",
+   "publish_at": "2026-12-11T09:00:00-08:00",
+   "publish_ms": 1797008400000,
+   "refresh_at": null
+  },
+  {
+   "slug": "iphone-17-buy-now-or-wait-for-iphone-18",
+   "title": "iPhone 17 or iPhone 18: Buy Now or Wait?",
+   "card_title": "iPhone 17 or iPhone 18",
+   "category": "Phones",
+   "pill": "📱 Phones",
+   "date": "December 13, 2026",
+   "publish_at": "2026-12-13T09:25:43-08:00",
+   "publish_ms": 1797182743000,
+   "refresh_at": null
+  },
+  {
+   "slug": "airpods-pro-3-vs-sony-wf-1000xm6",
+   "title": "AirPods Pro 3 vs Sony WF-1000XM6: Which Premium Earbuds Are Worth It?",
+   "card_title": "AirPods Pro 3 vs Sony WF-1000XM6",
+   "category": "Earbuds & Headphones",
+   "pill": "🎧 Earbuds & Headphones",
+   "date": "December 15, 2026",
+   "publish_at": "2026-12-15T09:00:00-08:00",
+   "publish_ms": 1797354000000,
+   "refresh_at": null
+  },
+  {
+   "slug": "nintendo-switch-2-vs-ps5",
+   "title": "Nintendo Switch 2 vs PS5: Which Console Should You Buy?",
+   "card_title": "Nintendo Switch 2 vs PS5",
+   "category": "Gaming",
+   "pill": "🎮 Gaming",
+   "date": "December 16, 2026",
+   "publish_at": "2026-12-16T09:00:00-08:00",
+   "publish_ms": 1797440400000,
+   "refresh_at": "2026-12-19T23:59:00-08:00"
+  },
+  {
+   "slug": "apple-watch-series-12-vs-galaxy-watch-9",
+   "title": "Apple Watch Series 12 vs Galaxy Watch9: Which Smartwatch Is Better?",
+   "card_title": "Apple Watch Series 12 vs Galaxy Watch9",
+   "category": "Smartwatches",
+   "pill": "⌚ Smartwatches",
+   "date": "December 17, 2026",
+   "publish_at": "2026-12-17T09:00:00-08:00",
+   "publish_ms": 1797526800000,
+   "refresh_at": null
+  },
+  {
+   "slug": "ring-vs-blink-security-cameras",
+   "title": "Ring vs Blink: Which Amazon Security Camera Should You Buy?",
+   "card_title": "Ring vs Blink",
+   "category": "Smart Home & Security",
+   "pill": "📹 Smart Home & Security",
+   "date": "December 18, 2026",
+   "publish_at": "2026-12-18T09:00:00-08:00",
+   "publish_ms": 1797613200000,
+   "refresh_at": null
+  },
+  {
+   "slug": "airpods-max-2-vs-sony-wh-1000xm6",
+   "title": "AirPods Max 2 vs Sony WH-1000XM6: Which Over-Ear Headphones Should You Buy?",
+   "card_title": "AirPods Max 2 vs Sony WH-1000XM6",
+   "category": "Earbuds & Headphones",
+   "pill": "🎧 Earbuds & Headphones",
+   "date": "December 19, 2026",
+   "publish_at": "2026-12-19T09:00:00-08:00",
+   "publish_ms": 1797699600000,
+   "refresh_at": null
+  },
+  {
+   "slug": "kindle-paperwhite-vs-kindle-colorsoft",
+   "title": "Kindle Paperwhite vs Kindle Colorsoft (2026): Is Color Worth It?",
+   "card_title": "Kindle Paperwhite vs Kindle Colorsoft (2026)",
+   "category": "Tablets & E-readers",
+   "pill": "Tablets & E-readers",
+   "date": "December 20, 2026",
+   "publish_at": "2026-12-20T09:00:00-08:00",
+   "publish_ms": 1797786000000,
+   "refresh_at": null
+  },
+  {
+   "slug": "galaxy-z-fold8-vs-iphone-duo",
+   "title": "Galaxy Z Fold8 vs iPhone Duo: Is a Foldable Worth It Right Now?",
+   "card_title": "Galaxy Z Fold8 vs iPhone Duo",
+   "category": "Phones",
+   "pill": "📱 Phones",
+   "date": "December 21, 2026",
+   "publish_at": "2026-12-21T09:00:00-08:00",
+   "publish_ms": 1797872400000,
+   "refresh_at": null
+  }
+ ]
+}
