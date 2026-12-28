@@ -336,3 +336,42 @@ body[data-page="article"] a.buy:hover,body[data-page="article"] .bk-pick-btn:hov
 .bk-foot a:hover{color:#fff!important}
 .bk-foot .bk-disc{color:#9aa4b0!important;border-top:1px solid rgba(255,255,255,.14)!important}
 .bk-hero,.bk-hero--sm{min-height:0!important;padding:24px 20px 20px!important}
+
+/* Option 2: Dark editorial koi banner (newsletter) & dark publisher footer */
+.bk-nlbar{
+  margin-top:34px!important;padding:28px 28px!important;min-height:132px;
+  background:linear-gradient(90deg,rgba(9,14,21,.92) 0%,rgba(9,14,21,.80) 48%,rgba(9,14,21,.22) 100%),url('/img/koi-bg-dark.webp') right center/cover no-repeat #0b111a!important;
+  border:1px solid #1e2a38!important;border-left:3px solid #1496ab!important;border-radius:3px;
+  color:#fff!important;
+}
+.bk-nlbar h2{color:#fff!important;text-shadow:0 1px 2px rgba(0,0,0,.45)}
+.bk-nlbar p{color:#d3dde7!important;text-shadow:0 1px 2px rgba(0,0,0,.45)}
+.bk-nlbar-form input[type=email]{
+  background:rgba(255,255,255,.96)!important;border:1px solid rgba(255,255,255,.35)!important;color:#111317!important;
+}
+.bk-nlbar-form button{
+  background:#12899c!important;color:#fff!important;border:1px solid rgba(255,255,255,.15)!important;
+}
+.bk-nlbar-form button:hover{background:#16a0b6!important}
+.bk-nlbar-fine{color:#c0ccd8!important;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+
+.bk-foot{
+  margin-top:44px!important;
+  background:linear-gradient(90deg,rgba(10,15,22,.94) 0%,rgba(10,15,22,.84) 52%,rgba(10,15,22,.34) 100%),url('/img/koi-bg-dark.webp') right center/cover no-repeat #0c1118!important;
+  color:#d0d8e0!important;border-top:3px solid #1496ab!important;
+}
+.bk-foot h2,.bk-foot .bk-fb{color:#fff!important;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.bk-foot a{color:#d6dfe8!important;text-shadow:0 1px 2px rgba(0,0,0,.55)}
+.bk-foot a:hover{color:#fff!important}
+.bk-foot p{color:#c2cdd8!important;text-shadow:0 1px 2px rgba(0,0,0,.55)}
+.bk-foot .bk-disc{color:#b3bfcc!important;border-top:1px solid rgba(255,255,255,.16)!important;text-shadow:0 1px 2px rgba(0,0,0,.55)}
+
+@media(max-width:960px){
+  .bk-nlbar{
+    padding:22px 18px!important;
+    background:linear-gradient(180deg,rgba(9,14,21,.90) 0%,rgba(9,14,21,.76) 58%,rgba(9,14,21,.34) 100%),url('/img/koi-bg-dark.webp') right bottom/cover no-repeat #0b111a!important;
+  }
+  .bk-foot{
+    background:linear-gradient(180deg,rgba(10,15,22,.92) 0%,rgba(10,15,22,.82) 65%,rgba(10,15,22,.42) 100%),url('/img/koi-bg-dark.webp') right bottom/cover no-repeat #0c1118!important;
+  }
+}
