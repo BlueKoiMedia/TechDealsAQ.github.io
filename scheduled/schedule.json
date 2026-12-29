@@ -979,6 +979,127 @@
       "publish_at": "2027-03-17T09:00:00-07:00",
       "publish_ms": 1805299200000,
       "refresh_at": null
+    },
+    {
+      "slug": "roborock-qrevo-curv-vs-roomba-max-875",
+      "title": "Roborock Qrevo Curv vs Roomba Max 875: Which Self-Cleaning Robot Vacuum Is Better?",
+      "card_title": "Roborock Qrevo Curv vs Roomba Max 875",
+      "category": "Robot Vacuums",
+      "pill": "Robot Vacuums",
+      "date": "March 18, 2027",
+      "publish_at": "2027-03-18T09:00:00-07:00",
+      "publish_ms": 1805385600000,
+      "refresh_at": null
+    },
+    {
+      "slug": "kindle-colorsoft-vs-kobo-libra-colour",
+      "title": "Kindle Colorsoft vs Kobo Libra Colour: Which Color E-reader Should You Buy?",
+      "card_title": "Kindle Colorsoft vs Kobo Libra Colour",
+      "category": "Tablets & E-readers",
+      "pill": "Tablets & E-readers",
+      "date": "March 19, 2027",
+      "publish_at": "2027-03-19T09:00:00-07:00",
+      "publish_ms": 1805472000000,
+      "refresh_at": null
+    },
+    {
+      "slug": "pixel-11-vs-iphone-17",
+      "title": "Pixel 11 vs iPhone 17: Which Base Flagship Is the Better Buy?",
+      "card_title": "Pixel 11 vs iPhone 17",
+      "category": "Phones",
+      "pill": "Phones",
+      "date": "March 20, 2027",
+      "publish_at": "2027-03-20T09:00:00-07:00",
+      "publish_ms": 1805558400000,
+      "refresh_at": null
+    },
+    {
+      "slug": "asus-rog-swift-oled-pg32ucdm-vs-lg-ultragear-32gs95ue",
+      "title": "ASUS ROG Swift OLED PG32UCDM vs LG UltraGear 32GS95UE: Which 32-Inch 4K OLED Wins?",
+      "card_title": "ASUS ROG Swift OLED PG32UCDM vs LG UltraGear 32GS95UE",
+      "category": "Monitors",
+      "pill": "Monitors",
+      "date": "March 21, 2027",
+      "publish_at": "2027-03-21T09:00:00-07:00",
+      "publish_ms": 1805644800000,
+      "refresh_at": null
+    },
+    {
+      "slug": "logitech-g-pro-x-superlight-2-vs-razer-deathadder-v3-pro",
+      "title": "Logitech G Pro X Superlight 2 vs Razer DeathAdder V3 Pro: Which Wireless Gaming Mouse Wins?",
+      "card_title": "Logitech G Pro X Superlight 2 vs Razer DeathAdder V3 Pro",
+      "category": "Keyboards & Mice",
+      "pill": "Keyboards & Mice",
+      "date": "March 22, 2027",
+      "publish_at": "2027-03-22T09:00:00-07:00",
+      "publish_ms": 1805731200000,
+      "refresh_at": null
+    },
+    {
+      "slug": "anker-maggo-power-bank-vs-belkin-boostcharge-pro",
+      "title": "Anker MagGo Power Bank vs Belkin BoostCharge Pro: Which Magnetic Power Bank Should You Buy?",
+      "card_title": "Anker MagGo Power Bank vs Belkin BoostCharge Pro",
+      "category": "Power Banks & Chargers",
+      "pill": "Power Banks & Chargers",
+      "date": "March 23, 2027",
+      "publish_at": "2027-03-23T09:00:00-07:00",
+      "publish_ms": 1805817600000,
+      "refresh_at": null
+    },
+    {
+      "slug": "galaxy-watch9-vs-garmin-forerunner-970",
+      "title": "Galaxy Watch9 vs Garmin Forerunner 970: Everyday Smartwatch or Serious Running Watch?",
+      "card_title": "Galaxy Watch9 vs Garmin Forerunner 970",
+      "category": "Wearables",
+      "pill": "Wearables",
+      "date": "March 24, 2027",
+      "publish_at": "2027-03-24T09:00:00-07:00",
+      "publish_ms": 1805904000000,
+      "refresh_at": null
+    },
+    {
+      "slug": "macbook-pro-14-m5-vs-surface-laptop-13-8-2026",
+      "title": "MacBook Pro 14-inch (M5) vs Surface Laptop 13.8-inch (2026): Which Pro Laptop Should You Buy?",
+      "card_title": "MacBook Pro 14-inch (M5) vs Surface Laptop 13.8-inch (2026)",
+      "category": "Laptops",
+      "pill": "Laptops",
+      "date": "March 25, 2027",
+      "publish_at": "2027-03-25T09:00:00-07:00",
+      "publish_ms": 1805990400000,
+      "refresh_at": null
+    },
+    {
+      "slug": "lenovo-legion-go-2-vs-rog-xbox-ally-x",
+      "title": "Lenovo Legion Go 2 vs ROG Xbox Ally X: Which Premium Windows Handheld Wins?",
+      "card_title": "Lenovo Legion Go 2 vs ROG Xbox Ally X",
+      "category": "Gaming Handhelds",
+      "pill": "Gaming Handhelds",
+      "date": "March 26, 2027",
+      "publish_at": "2027-03-26T09:00:00-07:00",
+      "publish_ms": 1806076800000,
+      "refresh_at": null
+    },
+    {
+      "slug": "sonos-arc-ultra-vs-samsung-hw-q990f",
+      "title": "Sonos Arc Ultra vs Samsung HW-Q990F: Single Soundbar or Full Surround Kit?",
+      "card_title": "Sonos Arc Ultra vs Samsung HW-Q990F",
+      "category": "Soundbars",
+      "pill": "Soundbars",
+      "date": "March 27, 2027",
+      "publish_at": "2027-03-27T09:00:00-07:00",
+      "publish_ms": 1806163200000,
+      "refresh_at": null
+    },
+    {
+      "slug": "bose-quietcomfort-ultra-earbuds-2nd-gen-vs-airpods-pro-3",
+      "title": "Bose QuietComfort Ultra Earbuds (2nd Gen) vs AirPods Pro 3: Which ANC Earbuds Should You Buy?",
+      "card_title": "Bose QuietComfort Ultra Earbuds (2nd Gen) vs AirPods Pro 3",
+      "category": "Earbuds & Headphones",
+      "pill": "Earbuds & Headphones",
+      "date": "March 28, 2027",
+      "publish_at": "2027-03-28T09:00:00-07:00",
+      "publish_ms": 1806249600000,
+      "refresh_at": null
     }
   ]
 }
