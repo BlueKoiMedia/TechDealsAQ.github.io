@@ -407,6 +407,116 @@
       "publish_at": "2027-01-24T09:00:00-08:00",
       "publish_ms": 1800810000000,
       "refresh_at": null
+    },
+    {
+      "slug": "garmin-forerunner-570-vs-apple-watch-series-12",
+      "title": "Garmin Forerunner 570 vs Apple Watch Series 12: Running Watch or Smartwatch?",
+      "card_title": "Garmin Forerunner 570 vs Apple Watch Series 12",
+      "category": "Wearables",
+      "pill": "Wearables",
+      "date": "January 25, 2027",
+      "publish_at": "2027-01-25T09:00:00-08:00",
+      "publish_ms": 1800896400000,
+      "refresh_at": null
+    },
+    {
+      "slug": "nothing-phone-4a-pro-vs-pixel-11",
+      "title": "Nothing Phone (4a) Pro vs Pixel 11: Which Mid-Range Android Phone Is the Smarter Buy?",
+      "card_title": "Nothing Phone (4a) Pro vs Pixel 11",
+      "category": "Phones",
+      "pill": "Phones",
+      "date": "January 26, 2027",
+      "publish_at": "2027-01-26T09:00:00-08:00",
+      "publish_ms": 1800982800000,
+      "refresh_at": null
+    },
+    {
+      "slug": "belkin-qi2-2-25w-2-in-1-vs-anker-maggo",
+      "title": "Belkin Qi2.2 25W 2-in-1 vs Anker MagGo: Which Magnetic Charger Should You Buy?",
+      "card_title": "Belkin Qi2.2 25W 2-in-1 vs Anker MagGo",
+      "category": "Power Banks & Chargers",
+      "pill": "Power Banks & Chargers",
+      "date": "January 27, 2027",
+      "publish_at": "2027-01-27T09:00:00-08:00",
+      "publish_ms": 1801069200000,
+      "refresh_at": null
+    },
+    {
+      "slug": "sony-bravia-8-ii-vs-lg-g6",
+      "title": "Sony BRAVIA 8 II vs LG G6: Which Premium OLED TV Is Worth the Splurge?",
+      "card_title": "Sony BRAVIA 8 II vs LG G6",
+      "category": "TVs",
+      "pill": "TVs",
+      "date": "January 28, 2027",
+      "publish_at": "2027-01-28T09:00:00-08:00",
+      "publish_ms": 1801155600000,
+      "refresh_at": null
+    },
+    {
+      "slug": "lenovo-legion-go-2-vs-msi-claw-8-ex-ai",
+      "title": "Lenovo Legion Go 2 vs MSI Claw 8 EX AI+: Big-Screen Handheld Showdown",
+      "card_title": "Lenovo Legion Go 2 vs MSI Claw 8 EX AI+",
+      "category": "Gaming Handhelds",
+      "pill": "Gaming Handhelds",
+      "date": "January 29, 2027",
+      "publish_at": "2027-01-29T09:00:00-08:00",
+      "publish_ms": 1801242000000,
+      "refresh_at": null
+    },
+    {
+      "slug": "surface-laptop-15-2026-vs-macbook-air-15-m5",
+      "title": "Surface Laptop 15-inch (2026) vs MacBook Air 15-inch (M5): Which Big-Screen Laptop Wins?",
+      "card_title": "Surface Laptop 15-inch (2026) vs MacBook Air 15-inch (M5)",
+      "category": "Laptops",
+      "pill": "Laptops",
+      "date": "January 30, 2027",
+      "publish_at": "2027-01-30T09:00:00-08:00",
+      "publish_ms": 1801328400000,
+      "refresh_at": null
+    },
+    {
+      "slug": "bose-ultra-open-earbuds-2nd-gen-vs-shokz-opendots",
+      "title": "Bose Ultra Open Earbuds (2nd Gen) vs Shokz OpenDots: Which Open-Ear Earbuds Should You Buy?",
+      "card_title": "Bose Ultra Open Earbuds (2nd Gen) vs Shokz OpenDots",
+      "category": "Earbuds & Headphones",
+      "pill": "Earbuds & Headphones",
+      "date": "January 31, 2027",
+      "publish_at": "2027-01-31T09:00:00-08:00",
+      "publish_ms": 1801414800000,
+      "refresh_at": null
+    },
+    {
+      "slug": "insta360-x5-vs-gopro-max2",
+      "title": "Insta360 X5 vs GoPro MAX2: Which 360 Action Camera Is Better?",
+      "card_title": "Insta360 X5 vs GoPro MAX2",
+      "category": "Cameras & Drones",
+      "pill": "Cameras & Drones",
+      "date": "February 1, 2027",
+      "publish_at": "2027-02-01T09:00:00-08:00",
+      "publish_ms": 1801501200000,
+      "refresh_at": null
+    },
+    {
+      "slug": "netgear-orbi-970-vs-eero-max-7",
+      "title": "Netgear Orbi 970 vs eero Max 7: Which Premium Wi-Fi 7 Mesh System Is Worth It?",
+      "card_title": "Netgear Orbi 970 vs eero Max 7",
+      "category": "Mesh Wi-Fi",
+      "pill": "Mesh Wi-Fi",
+      "date": "February 2, 2027",
+      "publish_at": "2027-02-02T09:00:00-08:00",
+      "publish_ms": 1801587600000,
+      "refresh_at": null
+    },
+    {
+      "slug": "roborock-saros-vs-dreame-x50-ultra",
+      "title": "Roborock Saros vs Dreame X50 Ultra: Which Flagship Robot Vacuum Wins?",
+      "card_title": "Roborock Saros vs Dreame X50 Ultra",
+      "category": "Robot Vacuums",
+      "pill": "Robot Vacuums",
+      "date": "February 3, 2027",
+      "publish_at": "2027-02-03T09:00:00-08:00",
+      "publish_ms": 1801674000000,
+      "refresh_at": null
     }
   ]
 }
