@@ -110,6 +110,83 @@
    "publish_at": "2026-12-22T09:00:00-08:00",
    "publish_ms": 1797958800000,
    "refresh_at": null
+  },
+  {
+   "slug": "macbook-air-m5-vs-surface-laptop-2026",
+   "title": "MacBook Air 13-inch (M5) vs Surface Laptop 13.8-inch (2026): Which Thin Laptop Should You Buy?",
+   "card_title": "MacBook Air 13-inch (M5) vs Surface Laptop 13.8-inch (2026)",
+   "category": "Laptops",
+   "pill": "Laptops",
+   "date": "December 29, 2026",
+   "publish_at": "2026-12-29T09:00:00-08:00",
+   "publish_ms": 1798563600000,
+   "refresh_at": null
+  },
+  {
+   "slug": "msi-claw-a8-vs-msi-claw-8-ex-ai",
+   "title": "MSI Claw A8 vs MSI Claw 8 EX AI+: Which Handheld Wins the MSI Showdown?",
+   "card_title": "MSI Claw A8 vs MSI Claw 8 EX AI+",
+   "category": "Gaming Handhelds",
+   "pill": "Gaming Handhelds",
+   "date": "December 30, 2026",
+   "publish_at": "2026-12-30T09:00:00-08:00",
+   "publish_ms": 1798650000000,
+   "refresh_at": null
+  },
+  {
+   "slug": "lg-c6-vs-samsung-s90h",
+   "title": "LG C6 vs Samsung S90H: Which 65-Inch OLED TV Should You Buy?",
+   "card_title": "LG C6 vs Samsung S90H",
+   "category": "TVs",
+   "pill": "TVs",
+   "date": "December 31, 2026",
+   "publish_at": "2026-12-31T09:00:00-08:00",
+   "publish_ms": 1798736400000,
+   "refresh_at": null
+  },
+  {
+   "slug": "samsung-odyssey-oled-g8-vs-lg-ultragear-27gx704a",
+   "title": "Samsung Odyssey OLED G8 (G80SH) vs LG UltraGear 27GX704A: 4K or 1440p OLED Monitor?",
+   "card_title": "Samsung Odyssey OLED G8 vs LG UltraGear 27GX704A",
+   "category": "Monitors",
+   "pill": "Monitors",
+   "date": "January 1, 2027",
+   "publish_at": "2027-01-01T09:00:00-08:00",
+   "publish_ms": 1798822800000,
+   "refresh_at": null
+  },
+  {
+   "slug": "sonos-arc-ultra-vs-bose-smart-ultra-soundbar",
+   "title": "Sonos Arc Ultra vs Bose Smart Ultra Soundbar: Which Dolby Atmos Soundbar Is Better?",
+   "card_title": "Sonos Arc Ultra vs Bose Smart Ultra Soundbar",
+   "category": "Soundbars",
+   "pill": "Soundbars",
+   "date": "January 2, 2027",
+   "publish_at": "2027-01-02T09:00:00-08:00",
+   "publish_ms": 1798909200000,
+   "refresh_at": null
+  },
+  {
+   "slug": "galaxy-buds4-pro-vs-bose-quietcomfort-ultra-earbuds",
+   "title": "Galaxy Buds4 Pro vs Bose QuietComfort Ultra Earbuds (2nd Gen): Which Premium Earbuds Should You Buy?",
+   "card_title": "Galaxy Buds4 Pro vs Bose QuietComfort Ultra Earbuds (2nd Gen)",
+   "category": "Earbuds & Headphones",
+   "pill": "Earbuds & Headphones",
+   "date": "January 3, 2027",
+   "publish_at": "2027-01-03T09:00:00-08:00",
+   "publish_ms": 1798995600000,
+   "refresh_at": null
+  },
+  {
+   "slug": "gopro-max2-vs-dji-osmo-360",
+   "title": "GoPro MAX2 vs DJI Osmo 360: Which 360 Camera Should You Buy?",
+   "card_title": "GoPro MAX2 vs DJI Osmo 360",
+   "category": "Cameras & Drones",
+   "pill": "Cameras & Drones",
+   "date": "January 4, 2027",
+   "publish_at": "2027-01-04T09:00:00-08:00",
+   "publish_ms": 1799082000000,
+   "refresh_at": null
   }
  ]
 }
