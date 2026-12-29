@@ -651,6 +651,17 @@
       "refresh_at": null
     },
     {
+      "slug": "dji-osmo-action-6-vs-gopro-hero13-black",
+      "title": "DJI Osmo Action 6 vs GoPro HERO13 Black: Which Action Camera Should You Buy?",
+      "card_title": "DJI Osmo Action 6 vs GoPro HERO13 Black",
+      "category": "Cameras & Drones",
+      "pill": "Cameras & Drones",
+      "date": "February 16, 2027",
+      "publish_at": "2027-02-16T09:00:00-08:00",
+      "publish_ms": 1802797200000,
+      "refresh_at": null
+    },
+    {
       "slug": "tp-link-deco-be63-vs-asus-zenwifi-bt10",
       "title": "TP-Link Deco BE63 vs ASUS ZenWiFi BT10: Which Wi-Fi 7 Mesh Kit Is Better?",
       "card_title": "TP-Link Deco BE63 vs ASUS ZenWiFi BT10",
@@ -736,6 +747,116 @@
       "date": "February 24, 2027",
       "publish_at": "2027-02-24T09:00:00-08:00",
       "publish_ms": 1803488400000,
+      "refresh_at": null
+    },
+    {
+      "slug": "pixel-watch-5-vs-garmin-venu-4",
+      "title": "Pixel Watch 5 vs Garmin Venu 4: Smartwatch Features or Battery Life?",
+      "card_title": "Pixel Watch 5 vs Garmin Venu 4",
+      "category": "Wearables",
+      "pill": "Wearables",
+      "date": "February 25, 2027",
+      "publish_at": "2027-02-25T09:00:00-08:00",
+      "publish_ms": 1803574800000,
+      "refresh_at": null
+    },
+    {
+      "slug": "macbook-air-15-m5-vs-dell-xps-16",
+      "title": "MacBook Air 15-inch (M5) vs Dell XPS 16: Which Big Thin Laptop Should You Buy?",
+      "card_title": "MacBook Air 15-inch (M5) vs Dell XPS 16",
+      "category": "Laptops",
+      "pill": "Laptops",
+      "date": "February 26, 2027",
+      "publish_at": "2027-02-26T09:00:00-08:00",
+      "publish_ms": 1803661200000,
+      "refresh_at": null
+    },
+    {
+      "slug": "lg-c6-vs-sony-bravia-8",
+      "title": "LG C6 vs Sony BRAVIA 8: Which OLED TV Is Better for Movies?",
+      "card_title": "LG C6 vs Sony BRAVIA 8",
+      "category": "TVs",
+      "pill": "TVs",
+      "date": "February 27, 2027",
+      "publish_at": "2027-02-27T09:00:00-08:00",
+      "publish_ms": 1803747600000,
+      "refresh_at": null
+    },
+    {
+      "slug": "steam-deck-oled-vs-lenovo-legion-go-s-steamos",
+      "title": "Steam Deck OLED vs Lenovo Legion Go S (SteamOS): Which SteamOS Handheld Wins?",
+      "card_title": "Steam Deck OLED vs Lenovo Legion Go S (SteamOS)",
+      "category": "Gaming Handhelds",
+      "pill": "Gaming Handhelds",
+      "date": "February 28, 2027",
+      "publish_at": "2027-02-28T09:00:00-08:00",
+      "publish_ms": 1803834000000,
+      "refresh_at": null
+    },
+    {
+      "slug": "sonos-era-300-vs-homepod-2nd-gen",
+      "title": "Sonos Era 300 vs HomePod (2nd Gen): Which Spatial Audio Speaker Should You Buy?",
+      "card_title": "Sonos Era 300 vs HomePod (2nd Gen)",
+      "category": "Smart Speakers",
+      "pill": "Smart Speakers",
+      "date": "March 1, 2027",
+      "publish_at": "2027-03-01T09:00:00-08:00",
+      "publish_ms": 1803920400000,
+      "refresh_at": null
+    },
+    {
+      "slug": "beats-studio-pro-vs-sony-wh-1000xm6",
+      "title": "Beats Studio Pro vs Sony WH-1000XM6: Which Over-Ear Headphones Are Worth It?",
+      "card_title": "Beats Studio Pro vs Sony WH-1000XM6",
+      "category": "Earbuds & Headphones",
+      "pill": "Earbuds & Headphones",
+      "date": "March 2, 2027",
+      "publish_at": "2027-03-02T09:00:00-08:00",
+      "publish_ms": 1804006800000,
+      "refresh_at": null
+    },
+    {
+      "slug": "dji-neo-2-vs-dji-flip",
+      "title": "DJI Neo 2 vs DJI Flip: Which Compact Drone Is Better for Beginners?",
+      "card_title": "DJI Neo 2 vs DJI Flip",
+      "category": "Cameras & Drones",
+      "pill": "Cameras & Drones",
+      "date": "March 3, 2027",
+      "publish_at": "2027-03-03T09:00:00-08:00",
+      "publish_ms": 1804093200000,
+      "refresh_at": null
+    },
+    {
+      "slug": "eero-7-vs-google-nest-wifi-pro",
+      "title": "eero 7 vs Google Nest Wifi Pro: Which Simple Mesh System Should You Buy?",
+      "card_title": "eero 7 vs Google Nest Wifi Pro",
+      "category": "Mesh Wi-Fi",
+      "pill": "Mesh Wi-Fi",
+      "date": "March 4, 2027",
+      "publish_at": "2027-03-04T09:00:00-08:00",
+      "publish_ms": 1804179600000,
+      "refresh_at": null
+    },
+    {
+      "slug": "dreame-d20-pro-plus-vs-shark-navigator-robot",
+      "title": "Dreame D20 Pro Plus vs Shark Navigator Robot: Which Budget Robot Vacuum Wins?",
+      "card_title": "Dreame D20 Pro Plus vs Shark Navigator Robot",
+      "category": "Robot Vacuums",
+      "pill": "Robot Vacuums",
+      "date": "March 5, 2027",
+      "publish_at": "2027-03-05T09:00:00-08:00",
+      "publish_ms": 1804266000000,
+      "refresh_at": null
+    },
+    {
+      "slug": "ipad-air-13-m4-vs-surface-pro-13-2026",
+      "title": "iPad Air 13-inch (M4) vs Surface Pro 13-inch (2026): Tablet or 2-in-1?",
+      "card_title": "iPad Air 13-inch (M4) vs Surface Pro 13-inch (2026)",
+      "category": "Tablets",
+      "pill": "Tablets",
+      "date": "March 6, 2027",
+      "publish_at": "2027-03-06T09:00:00-08:00",
+      "publish_ms": 1804352400000,
       "refresh_at": null
     }
   ]
