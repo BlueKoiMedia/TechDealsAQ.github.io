@@ -517,6 +517,116 @@
       "publish_at": "2027-02-03T09:00:00-08:00",
       "publish_ms": 1801674000000,
       "refresh_at": null
+    },
+    {
+      "slug": "galaxy-tab-s11-ultra-vs-ipad-air-13-m4",
+      "title": "Galaxy Tab S11 Ultra vs iPad Air 13-inch (M4): Which Big Tablet Should You Buy?",
+      "card_title": "Galaxy Tab S11 Ultra vs iPad Air 13-inch (M4)",
+      "category": "Tablets",
+      "pill": "Tablets",
+      "date": "February 4, 2027",
+      "publish_at": "2027-02-04T09:00:00-08:00",
+      "publish_ms": 1801760400000,
+      "refresh_at": null
+    },
+    {
+      "slug": "pixel-11-pro-xl-vs-iphone-18-pro-max",
+      "title": "Pixel 11 Pro XL vs iPhone 18 Pro Max: Android Giant or Apple Giant?",
+      "card_title": "Pixel 11 Pro XL vs iPhone 18 Pro Max",
+      "category": "Phones",
+      "pill": "Phones",
+      "date": "February 5, 2027",
+      "publish_at": "2027-02-05T09:00:00-08:00",
+      "publish_ms": 1801846800000,
+      "refresh_at": null
+    },
+    {
+      "slug": "samsung-odyssey-oled-g9-vs-lg-ultragear-45gx900a",
+      "title": "Samsung Odyssey OLED G9 vs LG UltraGear 45GX900A: Which Ultrawide Gaming Monitor Wins?",
+      "card_title": "Samsung Odyssey OLED G9 vs LG UltraGear 45GX900A",
+      "category": "Monitors",
+      "pill": "Monitors",
+      "date": "February 6, 2027",
+      "publish_at": "2027-02-06T09:00:00-08:00",
+      "publish_ms": 1801933200000,
+      "refresh_at": null
+    },
+    {
+      "slug": "sonos-ace-vs-bose-quietcomfort-ultra-headphones-2nd-gen",
+      "title": "Sonos Ace vs Bose QuietComfort Ultra Headphones (2nd Gen): Which Premium Headphones Should You Buy?",
+      "card_title": "Sonos Ace vs Bose QuietComfort Ultra Headphones (2nd Gen)",
+      "category": "Earbuds & Headphones",
+      "pill": "Earbuds & Headphones",
+      "date": "February 7, 2027",
+      "publish_at": "2027-02-07T09:00:00-08:00",
+      "publish_ms": 1802019600000,
+      "refresh_at": null
+    },
+    {
+      "slug": "logitech-mx-master-4-vs-mx-anywhere-3s",
+      "title": "Logitech MX Master 4 vs Logitech MX Anywhere 3S: Desk Mouse or Travel Mouse?",
+      "card_title": "Logitech MX Master 4 vs Logitech MX Anywhere 3S",
+      "category": "Keyboards & Mice",
+      "pill": "Keyboards & Mice",
+      "date": "February 8, 2027",
+      "publish_at": "2027-02-08T09:00:00-08:00",
+      "publish_ms": 1802106000000,
+      "refresh_at": null
+    },
+    {
+      "slug": "homepod-2nd-gen-vs-echo-studio",
+      "title": "HomePod (2nd Gen) vs Echo Studio: Which Smart Speaker Sounds Better?",
+      "card_title": "HomePod (2nd Gen) vs Echo Studio",
+      "category": "Smart Speakers",
+      "pill": "Smart Speakers",
+      "date": "February 9, 2027",
+      "publish_at": "2027-02-09T09:00:00-08:00",
+      "publish_ms": 1802192400000,
+      "refresh_at": null
+    },
+    {
+      "slug": "garmin-instinct-3-solar-vs-apple-watch-ultra-3",
+      "title": "Garmin Instinct 3 Solar vs Apple Watch Ultra 3: Rugged Watch Showdown",
+      "card_title": "Garmin Instinct 3 Solar vs Apple Watch Ultra 3",
+      "category": "Wearables",
+      "pill": "Wearables",
+      "date": "February 10, 2027",
+      "publish_at": "2027-02-10T09:00:00-08:00",
+      "publish_ms": 1802278800000,
+      "refresh_at": null
+    },
+    {
+      "slug": "dell-14-plus-vs-surface-laptop-13-8-2026",
+      "title": "Dell 14 Plus vs Surface Laptop 13.8-inch (2026): Which Everyday Laptop Is Better?",
+      "card_title": "Dell 14 Plus vs Surface Laptop 13.8-inch (2026)",
+      "category": "Laptops",
+      "pill": "Laptops",
+      "date": "February 11, 2027",
+      "publish_at": "2027-02-11T09:00:00-08:00",
+      "publish_ms": 1802365200000,
+      "refresh_at": null
+    },
+    {
+      "slug": "samsung-the-frame-pro-2026-vs-hisense-canvastv",
+      "title": "Samsung The Frame Pro (2026) vs Hisense CanvasTV: Which Art TV Should You Buy?",
+      "card_title": "Samsung The Frame Pro (2026) vs Hisense CanvasTV",
+      "category": "TVs",
+      "pill": "TVs",
+      "date": "February 12, 2027",
+      "publish_at": "2027-02-12T09:00:00-08:00",
+      "publish_ms": 1802451600000,
+      "refresh_at": null
+    },
+    {
+      "slug": "msi-claw-a8-vs-lenovo-legion-go-s",
+      "title": "MSI Claw A8 vs Lenovo Legion Go S: Which Mid-Range Handheld Is the Better Deal?",
+      "card_title": "MSI Claw A8 vs Lenovo Legion Go S",
+      "category": "Gaming Handhelds",
+      "pill": "Gaming Handhelds",
+      "date": "February 13, 2027",
+      "publish_at": "2027-02-13T09:00:00-08:00",
+      "publish_ms": 1802538000000,
+      "refresh_at": null
     }
   ]
 }
