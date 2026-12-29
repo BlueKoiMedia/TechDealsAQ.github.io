@@ -187,6 +187,116 @@
    "publish_at": "2027-01-04T09:00:00-08:00",
    "publish_ms": 1799082000000,
    "refresh_at": null
+  },
+  {
+   "slug": "ipad-air-m4-vs-galaxy-tab-s11",
+   "title": "iPad Air 11-inch (M4) vs Galaxy Tab S11: Which Mid-Range Tablet Is the Better Buy?",
+   "card_title": "iPad Air 11-inch (M4) vs Galaxy Tab S11",
+   "category": "Tablets",
+   "pill": "Tablets",
+   "date": "January 5, 2027",
+   "publish_at": "2027-01-05T09:00:00-08:00",
+   "publish_ms": 1799168400000,
+   "refresh_at": null
+  },
+  {
+   "slug": "pixel-11-pro-vs-galaxy-s26",
+   "title": "Pixel 11 Pro vs Galaxy S26: Which Android Flagship Should You Buy?",
+   "card_title": "Pixel 11 Pro vs Galaxy S26",
+   "category": "Phones",
+   "pill": "Phones",
+   "date": "January 6, 2027",
+   "publish_at": "2027-01-06T09:00:00-08:00",
+   "publish_ms": 1799254800000,
+   "refresh_at": null
+  },
+  {
+   "slug": "pixel-watch-5-vs-galaxy-watch9",
+   "title": "Pixel Watch 5 vs Galaxy Watch9: Which Android Smartwatch Wins?",
+   "card_title": "Pixel Watch 5 vs Galaxy Watch9",
+   "category": "Wearables",
+   "pill": "Wearables",
+   "date": "January 7, 2027",
+   "publish_at": "2027-01-07T09:00:00-08:00",
+   "publish_ms": 1799341200000,
+   "refresh_at": null
+  },
+  {
+   "slug": "roomba-max-875-vs-dreame-aqua10-ultra-roller",
+   "title": "Roomba Max 875 vs Dreame Aqua10 Ultra Roller: Which Robot Vacuum and Mop Is Better?",
+   "card_title": "Roomba Max 875 vs Dreame Aqua10 Ultra Roller",
+   "category": "Robot Vacuums",
+   "pill": "Robot Vacuums",
+   "date": "January 8, 2027",
+   "publish_at": "2027-01-08T09:00:00-08:00",
+   "publish_ms": 1799427600000,
+   "refresh_at": null
+  },
+  {
+   "slug": "logitech-g-pro-2-lightspeed-vs-razer-viper-v3-pro",
+   "title": "Logitech G Pro 2 Lightspeed vs Razer Viper V3 Pro: Which Esports Mouse Should You Buy?",
+   "card_title": "Logitech G Pro 2 Lightspeed vs Razer Viper V3 Pro",
+   "category": "Keyboards & Mice",
+   "pill": "Keyboards & Mice",
+   "date": "January 9, 2027",
+   "publish_at": "2027-01-09T09:00:00-08:00",
+   "publish_ms": 1799514000000,
+   "refresh_at": null
+  },
+  {
+   "slug": "anker-prime-27650-vs-ugreen-nexode-25000",
+   "title": "Anker Prime 27,650mAh Power Bank vs UGREEN Nexode 25000mAh 145W: Which Power Bank Should You Pack?",
+   "card_title": "Anker Prime 27,650mAh vs UGREEN Nexode 25000mAh 145W",
+   "category": "Power Banks & Chargers",
+   "pill": "Power Banks & Chargers",
+   "date": "January 10, 2027",
+   "publish_at": "2027-01-10T09:00:00-08:00",
+   "publish_ms": 1799600400000,
+   "refresh_at": null
+  },
+  {
+   "slug": "macbook-pro-16-m5-pro-vs-galaxy-book6-ultra",
+   "title": "MacBook Pro 16-inch (M5 Pro) vs Galaxy Book6 Ultra: Which Premium Laptop Is Worth It?",
+   "card_title": "MacBook Pro 16-inch (M5 Pro) vs Galaxy Book6 Ultra",
+   "category": "Laptops",
+   "pill": "Laptops",
+   "date": "January 11, 2027",
+   "publish_at": "2027-01-11T09:00:00-08:00",
+   "publish_ms": 1799686800000,
+   "refresh_at": null
+  },
+  {
+   "slug": "tcl-qm8l-vs-samsung-qn90h",
+   "title": "TCL QM8L vs Samsung QN90H: Which Mini-LED TV Gives You More for Your Money?",
+   "card_title": "TCL QM8L vs Samsung QN90H",
+   "category": "TVs",
+   "pill": "TVs",
+   "date": "January 12, 2027",
+   "publish_at": "2027-01-12T09:00:00-08:00",
+   "publish_ms": 1799773200000,
+   "refresh_at": null
+  },
+  {
+   "slug": "rog-xbox-ally-x-vs-steam-deck-oled",
+   "title": "ROG Xbox Ally X vs Steam Deck OLED: Windows Handheld or SteamOS Handheld?",
+   "card_title": "ROG Xbox Ally X vs Steam Deck OLED",
+   "category": "Gaming Handhelds",
+   "pill": "Gaming Handhelds",
+   "date": "January 13, 2027",
+   "publish_at": "2027-01-13T09:00:00-08:00",
+   "publish_ms": 1799859600000,
+   "refresh_at": null
+  },
+  {
+   "slug": "eero-pro-7-vs-tp-link-deco-be65",
+   "title": "eero Pro 7 vs TP-Link Deco BE65: Which Wi-Fi 7 Mesh System Should You Buy?",
+   "card_title": "eero Pro 7 vs TP-Link Deco BE65",
+   "category": "Mesh Wi-Fi",
+   "pill": "Mesh Wi-Fi",
+   "date": "January 14, 2027",
+   "publish_at": "2027-01-14T09:00:00-08:00",
+   "publish_ms": 1799946000000,
+   "refresh_at": null
   }
  ]
 }
