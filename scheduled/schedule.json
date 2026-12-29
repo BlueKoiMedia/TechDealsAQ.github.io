@@ -858,6 +858,127 @@
       "publish_at": "2027-03-06T09:00:00-08:00",
       "publish_ms": 1804352400000,
       "refresh_at": null
+    },
+    {
+      "slug": "iphone-18-pro-vs-galaxy-s26",
+      "title": "iPhone 18 Pro vs Galaxy S26: Which Pro Phone Should You Buy?",
+      "card_title": "iPhone 18 Pro vs Galaxy S26",
+      "category": "Phones",
+      "pill": "Phones",
+      "date": "March 7, 2027",
+      "publish_at": "2027-03-07T09:00:00-08:00",
+      "publish_ms": 1804438800000,
+      "refresh_at": null
+    },
+    {
+      "slug": "dell-32-plus-4k-qd-oled-s3225qc-vs-samsung-odyssey-oled-g8-32",
+      "title": "Dell 32 Plus 4K QD-OLED (S3225QC) vs Samsung Odyssey OLED G8 32-inch: Which 4K OLED Monitor Wins?",
+      "card_title": "Dell 32 Plus 4K QD-OLED vs Samsung Odyssey OLED G8 32-inch",
+      "category": "Monitors",
+      "pill": "Monitors",
+      "date": "March 8, 2027",
+      "publish_at": "2027-03-08T09:00:00-08:00",
+      "publish_ms": 1804525200000,
+      "refresh_at": null
+    },
+    {
+      "slug": "razer-huntsman-v3-pro-vs-logitech-g-pro-x-tkl",
+      "title": "Razer Huntsman V3 Pro vs Logitech G Pro X TKL: Which Gaming Keyboard Should You Buy?",
+      "card_title": "Razer Huntsman V3 Pro vs Logitech G Pro X TKL",
+      "category": "Keyboards & Mice",
+      "pill": "Keyboards & Mice",
+      "date": "March 9, 2027",
+      "publish_at": "2027-03-09T09:00:00-08:00",
+      "publish_ms": 1804611600000,
+      "refresh_at": null
+    },
+    {
+      "slug": "oura-ring-4-vs-whoop-5",
+      "title": "Oura Ring 4 vs Whoop 5.0: Smart Ring or Fitness Band?",
+      "card_title": "Oura Ring 4 vs Whoop 5.0",
+      "category": "Wearables",
+      "pill": "Wearables",
+      "date": "March 10, 2027",
+      "publish_at": "2027-03-10T09:00:00-08:00",
+      "publish_ms": 1804698000000,
+      "refresh_at": null
+    },
+    {
+      "slug": "galaxy-book6-vs-lg-gram-14",
+      "title": "Galaxy Book6 vs LG gram 14: Which Windows Ultraportable Should You Buy?",
+      "card_title": "Galaxy Book6 vs LG gram 14",
+      "category": "Laptops",
+      "pill": "Laptops",
+      "date": "March 11, 2027",
+      "publish_at": "2027-03-11T09:00:00-08:00",
+      "publish_ms": 1804784400000,
+      "refresh_at": null
+    },
+    {
+      "slug": "samsung-s95h-vs-lg-g6",
+      "title": "Samsung S95H vs LG G6: Which Flagship OLED TV Wins?",
+      "card_title": "Samsung S95H vs LG G6",
+      "category": "TVs",
+      "pill": "TVs",
+      "date": "March 12, 2027",
+      "publish_at": "2027-03-12T09:00:00-08:00",
+      "publish_ms": 1804870800000,
+      "refresh_at": null
+    },
+    {
+      "slug": "rog-xbox-ally-x20-vs-msi-claw-8-ex-ai",
+      "title": "ROG Xbox Ally X20 vs MSI Claw 8 EX AI+: 2026 Handheld Heavyweights",
+      "card_title": "ROG Xbox Ally X20 vs MSI Claw 8 EX AI+",
+      "category": "Gaming Handhelds",
+      "pill": "Gaming Handhelds",
+      "date": "March 13, 2027",
+      "publish_at": "2027-03-13T09:00:00-08:00",
+      "publish_ms": 1804957200000,
+      "refresh_at": null
+    },
+    {
+      "slug": "jbl-bar-500mk2-vs-sony-bravia-theater-bar-7",
+      "title": "JBL Bar 500MK2 vs Sony BRAVIA Theater Bar 7: Which Soundbar With a Sub Is Better?",
+      "card_title": "JBL Bar 500MK2 vs Sony BRAVIA Theater Bar 7",
+      "category": "Soundbars",
+      "pill": "Soundbars",
+      "date": "March 14, 2027",
+      "publish_at": "2027-03-14T09:00:00-07:00",
+      "publish_ms": 1805040000000,
+      "refresh_at": null
+    },
+    {
+      "slug": "airpods-pro-3-vs-galaxy-buds4-pro",
+      "title": "AirPods Pro 3 vs Galaxy Buds4 Pro: Which Earbuds Fit Your Phone Best?",
+      "card_title": "AirPods Pro 3 vs Galaxy Buds4 Pro",
+      "category": "Earbuds & Headphones",
+      "pill": "Earbuds & Headphones",
+      "date": "March 15, 2027",
+      "publish_at": "2027-03-15T09:00:00-07:00",
+      "publish_ms": 1805126400000,
+      "refresh_at": null
+    },
+    {
+      "slug": "canon-eos-r6-mark-iii-vs-sony-a7-v",
+      "title": "Canon EOS R6 Mark III vs Sony A7 V: Which Full-Frame Camera Should You Buy?",
+      "card_title": "Canon EOS R6 Mark III vs Sony A7 V",
+      "category": "Cameras & Drones",
+      "pill": "Cameras & Drones",
+      "date": "March 16, 2027",
+      "publish_at": "2027-03-16T09:00:00-07:00",
+      "publish_ms": 1805212800000,
+      "refresh_at": null
+    },
+    {
+      "slug": "asus-zenwifi-bq16-pro-vs-netgear-orbi-870",
+      "title": "ASUS ZenWiFi BQ16 Pro vs Netgear Orbi 870: Which Wi-Fi 7 Mesh System Wins?",
+      "card_title": "ASUS ZenWiFi BQ16 Pro vs Netgear Orbi 870",
+      "category": "Mesh Wi-Fi",
+      "pill": "Mesh Wi-Fi",
+      "date": "March 17, 2027",
+      "publish_at": "2027-03-17T09:00:00-07:00",
+      "publish_ms": 1805299200000,
+      "refresh_at": null
     }
   ]
 }
